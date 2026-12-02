@@ -4,7 +4,7 @@ Name:		suck
 Version:	4.3.5
 Release:	1
 Source:		https://github.com/lazarus-pkgs/suck/archive/refs/tags/%{version}/%{name}-%{version}.tar.gz
-URL:		https://home.comcast.net/~bobyetman/index.html
+URL:		https://github.com/lazarus-pkgs/suck
 BuildRoot:	%{_tmppath}/%{name}-buildroot
 License:	Public Domain
 Group:		Networking/News
